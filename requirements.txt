@@ -1,0 +1,37 @@
+# API
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+python-multipart>=0.0.6
+
+# LangChain
+langchain>=0.1.0
+langchain-core>=0.1.0
+langchain-community>=0.0.10
+langchain-openai>=0.0.5
+langchain-text-splitters>=0.0.1
+
+# Vector DB
+qdrant-client>=1.7.0
+
+# Embeddings & Reranker
+FlagEmbedding>=1.2.0
+sentence-transformers>=2.2.0
+torch>=2.0.0
+
+# PDF Processing
+pymupdf>=1.23.0
+
+# Config
+pyyaml>=6.0.0
+
+# HTTP Client
+httpx>=0.26.0
+
+# Utilities
+python-dotenv>=1.0.0
+
+# Async Queue
+arq>=0.25.0
+redis>=5.0.0
